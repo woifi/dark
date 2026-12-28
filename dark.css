@@ -38,3 +38,23 @@ div:has(> .insider-sponsorship) {
     --mb-colour-greyscale-london-100: #FFFFFF !important;
     --mb-colour-base-chicago-30: #1F2E7A !important;
 }
+
+/*
+ * Video page (/video). Matched on the readable part of the class names,
+ * since the suffixes are build hashes that change between deploys.
+ */
+
+/* featured box: cream on the original site */
+[class*="FeaturedVideo-module_featuredVideo__"] {
+    --mb-colour-canvas-los-angeles-90: #1a1a1a !important;
+}
+
+/* gradient behind the play button: keep the original dark fade */
+[class*="FeaturedVideo-module_thumbnail__"]::after {
+    --mb-colour-greyscale-london-5: #0D0D0D !important;
+}
+
+/* play icon on the carousel cards: keep it white */
+[class*="CarouselItem-module_play__"] {
+    --mb-colour-greyscale-london-100: #FFFFFF !important;
+}
